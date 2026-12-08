@@ -4,24 +4,24 @@
 
 <br /><br />
 
-<img src="https://img.shields.io/badge/SYSTEM_STATUS-ONLINE-F47719?style=for-the-badge&labelColor=17130E" alt="System Online" />
-<img src="https://img.shields.io/badge/MODE-AI--NATIVE_ENGINEERING-F2C477?style=for-the-badge&labelColor=17130E" alt="AI-Native Engineering" />
-<img src="https://img.shields.io/badge/STUDIO-MZ_APP_STUDIO-D9A04C?style=for-the-badge&labelColor=17130E" alt="MZ App Studio" />
+<img src="[https://img.shields.io/badge/SYSTEM_STATUS-ONLINE-F47719?style=for-the-badge&labelColor=17130E](https://img.shields.io/badge/SYSTEM_STATUS-ONLINE-F47719?style=for-the-badge&labelColor=17130E)" alt="System Online" />
+<img src="[https://img.shields.io/badge/MODE-AI--NATIVE_ENGINEERING-F2C477?style=for-the-badge&labelColor=17130E](https://img.shields.io/badge/MODE-AI--NATIVE_ENGINEERING-F2C477?style=for-the-badge&labelColor=17130E)" alt="AI-Native Engineering" />
+<img src="[https://img.shields.io/badge/STUDIO-MZ_APP_STUDIO-D9A04C?style=for-the-badge&labelColor=17130E](https://img.shields.io/badge/STUDIO-MZ_APP_STUDIO-D9A04C?style=for-the-badge&labelColor=17130E)" alt="MZ App Studio" />
 
 <br /><br />
 
-<a href="https://muzammil0369.github.io/mzappstudio-site/"><img src="https://img.shields.io/badge/01_//_PORTFOLIO-F47719?style=for-the-badge&labelColor=17130E&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://github.com/Muzammil0369"><img src="https://img.shields.io/badge/02_//_GITHUB-F2C477?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/muzammil-asif-66ba18382/"><img src="https://img.shields.io/badge/03_//_LINKEDIN-D9A04C?style=for-the-badge&labelColor=17130E&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:mzappstudio@outlook.com"><img src="https://img.shields.io/badge/04_//_TRANSMIT-17130E?style=for-the-badge&labelColor=17130E&logo=microsoftoutlook&logoColor=F2C477" alt="Contact" /></a>
+<a href="[https://muzammil0369.github.io/mzappstudio-site/](https://muzammil0369.github.io/mzappstudio-site/)"><img src="[https://img.shields.io/badge/01_//_PORTFOLIO-F47719?style=for-the-badge&labelColor=17130E&logo=googlechrome&logoColor=white](https://img.shields.io/badge/01_//_PORTFOLIO-F47719?style=for-the-badge&labelColor=17130E&logo=googlechrome&logoColor=white)" alt="Portfolio" /></a>
+<a href="[https://github.com/Muzammil0369](https://github.com/Muzammil0369)"><img src="[https://img.shields.io/badge/02_//_GITHUB-F2C477?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white](https://img.shields.io/badge/02_//_GITHUB-F2C477?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white)" alt="GitHub" /></a>
+<a href="[https://www.linkedin.com/in/muzammil-asif-66ba18382/](https://www.linkedin.com/in/muzammil-asif-66ba18382/)"><img src="[https://img.shields.io/badge/03_//_LINKEDIN-D9A04C?style=for-the-badge&labelColor=17130E&logo=linkedin&logoColor=white](https://img.shields.io/badge/03_//_LINKEDIN-D9A04C?style=for-the-badge&labelColor=17130E&logo=linkedin&logoColor=white)" alt="LinkedIn" /></a>
+<a href="mailto:mzappstudio@outlook.com"><img src="[https://img.shields.io/badge/04_//_TRANSMIT-17130E?style=for-the-badge&labelColor=17130E&logo=microsoftoutlook&logoColor=F2C477](https://img.shields.io/badge/04_//_TRANSMIT-17130E?style=for-the-badge&labelColor=17130E&logo=microsoftoutlook&logoColor=F2C477)" alt="Contact" /></a>
 
 <br /><br />
 
-<img src="https://komarev.com/ghpvc/?username=Muzammil0369&style=flat-square&color=F47719&labelColor=17130E&label=TELEMETRY+VIEWS" alt="Profile views" />
+<img src="[https://komarev.com/ghpvc/?username=Muzammil0369&style=flat-square&color=F47719&labelColor=17130E&label=TELEMETRY+VIEWS](https://komarev.com/ghpvc/?username=Muzammil0369&style=flat-square&color=F47719&labelColor=17130E&label=TELEMETRY+VIEWS)" alt="Profile views" />
 &nbsp;
-<img src="https://img.shields.io/github/followers/Muzammil0369?style=flat-square&color=F47719&labelColor=17130E&label=NETWORK+NODES" alt="Followers" />
+<img src="[https://img.shields.io/github/followers/Muzammil0369?style=flat-square&color=F47719&labelColor=17130E&label=NETWORK+NODES](https://img.shields.io/github/followers/Muzammil0369?style=flat-square&color=F47719&labelColor=17130E&label=NETWORK+NODES)" alt="Followers" />
 &nbsp;
-<img src="https://img.shields.io/github/stars/Muzammil0369?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=F47719&labelColor=17130E&label=STAR+SIGNALS" alt="GitHub stars" />
+<img src="[https://img.shields.io/github/stars/Muzammil0369?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=F47719&labelColor=17130E&label=STAR+SIGNALS](https://img.shields.io/github/stars/Muzammil0369?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=F47719&labelColor=17130E&label=STAR+SIGNALS)" alt="GitHub stars" />
 
 </div>
 
@@ -29,52 +29,35 @@
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="56%" valign="top">
 
-### `[00]` OPERATOR // MUZAMMIL ASIF
+### `00` // MUZAMMIL ASIF
 
 **Engineering intelligent products, not static screens.**
 
 Flutter, Full-Stack & Applied AI Engineer · Founder, **MZ App Studio**
 
-I architect and deploy autonomous, high-craft digital products from zero to production — fusing pixel-accurate UI systems, real-time cloud backends, and structured LLM pipelines into fast mobile and web software.
+I architect and ship production software end-to-end — fusing pixel-exact UI systems, real-time cloud backends, and structured LLM pipelines into fast mobile and web applications.
 
-```yaml
-IDENTITY:
-  handle: "@Muzammil0369"
-  studio: "MZ App Studio"
-  mission: "Figma + Cloud + Applied AI -> Production Apps"
-
-EXECUTION_PIPELINE:
-  01_ARCHITECT: "System design, data modeling & role-based schemas"
-  02_SYNTHESIZE: "Pixel-exact Flutter & Next.js interface engineering"
-  03_AUGMENT: "Gemini API, structured outputs & intelligent workflows"
-  04_DEPLOY: "Zero-to-one release, telemetry & production scaling"
-```
+- **`01 // ARCHITECT`** — System design, data modeling & role-based schemas
+- **`02 // SYNTHESIZE`** — Pixel-exact Flutter & Next.js interface engineering
+- **`03 // AUGMENT`** — Gemini API, structured outputs & intelligent workflows
+- **`04 // DEPLOY`** — Zero-to-one release, telemetry & production scaling
 
 </td>
-<td width="42%" valign="top">
+<td width="44%" valign="top">
 
-### `[SYS]` ACTIVE DIRECTIVES
+### `SYS` // ACTIVE DIRECTIVES
 
-```text
-┌──────────────────────────────────────────┐
-│  CORE KERNEL // 2026                     │
-├──────────────────────────────────────────┤
-│  [+] Applied AI & LLM Pipelines          │
-│  [+] Figma -> Flutter High-Speed Builds  │
-│  [+] Multi-Role SaaS & Booking Engines   │
-│  [+] Real-Time Firebase / Supabase Sync  │
-│  [+] Full-Stack Next.js & TypeScript     │
-└──────────────────────────────────────────┘
-```
+- **Applied AI & LLM Pipelines** — Structured Gemini workflows inside mobile & web apps
+- **Figma → Flutter Craft** — High-velocity, modular, state-managed mobile builds
+- **Multi-Role Backends** — Real-time booking engines & role-isolated dashboards
+- **Cloud Sync** — Firebase, Cloud Firestore & Supabase architectures
 
 > **STUDIO AXIOM**
 > *Build with precision. Automate with intelligence. Scale without friction.*
 
-<br />
-
-`LATENCY: LOW` &nbsp;·&nbsp; `BUILD: DETERMINISTIC` &nbsp;·&nbsp; `STATUS: OPEN TO COLLAB`
+`LATENCY: LOW` · `STATUS: OPEN TO COLLAB`
 
 </td>
 </tr>
@@ -90,17 +73,15 @@ EXECUTION_PIPELINE:
 
 **Multi-role salon discovery, real-time slot engine & partner operations platform.**
 
-</div>
+`CLIENT APP (FLUTTER)` &nbsp;⟶&nbsp; `FIREBASE & SUPABASE REAL-TIME CORE` &nbsp;⟶&nbsp; `SALON & WEB ADMIN`
 
-```text
-[ CLIENT APP (FLUTTER) ] <==== REAL-TIME SYNC ====> [ FIREBASE / SUPABASE CORE ] <==== LIVE TELEMETRY ====> [ SALON & WEB ADMIN ]
-```
+</div>
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-#### `NODE_01` // CLIENT LAYER
+#### `01` // CLIENT LAYER
 
 - Geo-aware salon & service discovery
 - Live urgent appointment slot search
@@ -110,7 +91,7 @@ EXECUTION_PIPELINE:
 </td>
 <td width="33%" valign="top">
 
-#### `NODE_02` // PARTNER ENGINE
+#### `02` // PARTNER ENGINE
 
 - Salon owner command dashboard
 - Dynamic pricing, services & staff
@@ -120,7 +101,7 @@ EXECUTION_PIPELINE:
 </td>
 <td width="34%" valign="top">
 
-#### `NODE_03` // ADMIN CONTROL
+#### `03` // ADMIN CONTROL
 
 - Web-based multi-tenant oversight
 - Revenue & booking telemetry
@@ -133,14 +114,14 @@ EXECUTION_PIPELINE:
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/FLUTTER-17130E?style=flat-square&logo=flutter&logoColor=F2C477" alt="Flutter" />
-<img src="https://img.shields.io/badge/DART-17130E?style=flat-square&logo=dart&logoColor=F2C477" alt="Dart" />
-<img src="https://img.shields.io/badge/FIREBASE-17130E?style=flat-square&logo=firebase&logoColor=F2C477" alt="Firebase" />
-<img src="https://img.shields.io/badge/SUPABASE-17130E?style=flat-square&logo=supabase&logoColor=F2C477" alt="Supabase" />
+<img src="[https://img.shields.io/badge/FLUTTER-17130E?style=flat-square&logo=flutter&logoColor=F2C477](https://img.shields.io/badge/FLUTTER-17130E?style=flat-square&logo=flutter&logoColor=F2C477)" alt="Flutter" />
+<img src="[https://img.shields.io/badge/DART-17130E?style=flat-square&logo=dart&logoColor=F2C477](https://img.shields.io/badge/DART-17130E?style=flat-square&logo=dart&logoColor=F2C477)" alt="Dart" />
+<img src="[https://img.shields.io/badge/FIREBASE-17130E?style=flat-square&logo=firebase&logoColor=F2C477](https://img.shields.io/badge/FIREBASE-17130E?style=flat-square&logo=firebase&logoColor=F2C477)" alt="Firebase" />
+<img src="[https://img.shields.io/badge/SUPABASE-17130E?style=flat-square&logo=supabase&logoColor=F2C477](https://img.shields.io/badge/SUPABASE-17130E?style=flat-square&logo=supabase&logoColor=F2C477)" alt="Supabase" />
 
 <br /><br />
 
-<a href="https://github.com/Muzammil0369/saloon_app"><img src="https://img.shields.io/badge/INSPECT_SALONIFY_SOURCE-F47719?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white" alt="Explore Salonify repository" /></a>
+<a href="[https://github.com/Muzammil0369/saloon_app](https://github.com/Muzammil0369/saloon_app)"><img src="[https://img.shields.io/badge/INSPECT_SALONIFY_SOURCE-F47719?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white](https://img.shields.io/badge/INSPECT_SALONIFY_SOURCE-F47719?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white)" alt="Explore Salonify repository" /></a>
 
 </div>
 
@@ -162,13 +143,9 @@ EXECUTION_PIPELINE:
 
 Intelligent wellness copilot powered by the **Gemini API** — converting unstructured user health context into deterministic, structured mobile guidance.
 
-```text
-INPUT: Raw Health Context -> GEMINI PIPELINE -> OUTPUT: Structured Care Plan
-```
-
 `FLUTTER` &nbsp; `DART` &nbsp; `GEMINI API` &nbsp; `STRUCTURED AI`
 
-<sub>`ACCESS: PRIVATE REPOSITORY · ACTIVE R&D`</sub>
+<sub>`PRIVATE REPOSITORY · ACTIVE R&D`</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -176,10 +153,6 @@ INPUT: Raw Health Context -> GEMINI PIPELINE -> OUTPUT: Structured Care Plan
 ### `02` // INFLUXBRIDGE &nbsp; ![FINTECH](https://img.shields.io/badge/MARKETPLACE-F2C477?style=flat-square&labelColor=17130E)
 
 Multi-sided fintech and creator-commerce infrastructure connecting brands, creators, and agencies through role-isolated operational pipelines.
-
-```text
-ENTITIES: Brands × Creators × Agencies -> Automated Workflow Engine
-```
 
 `NEXT.JS` &nbsp; `TYPESCRIPT` &nbsp; `SUPABASE`
 
@@ -194,28 +167,20 @@ ENTITIES: Brands × Creators × Agencies -> Automated Workflow Engine
 
 Independent product engineering studio shipping mobile apps, web systems, and AI-augmented products from Figma architecture to production release.
 
-```text
-DELIVERY: Concept -> Figma System -> Full-Stack Build -> Live Launch
-```
-
 `PRODUCT ARCHITECTURE` &nbsp; `FLUTTER` &nbsp; `WEB`
 
-<a href="https://muzammil0369.github.io/mzappstudio-site/">LAUNCH STUDIO PORTAL ↗</a>
+<a href="[https://muzammil0369.github.io/mzappstudio-site/](https://muzammil0369.github.io/mzappstudio-site/)">LAUNCH STUDIO PORTAL ↗</a>
 
 </td>
 <td width="50%" valign="top">
 
-### `04` // FIGMA → FLUTTER PROTOCOL &nbsp; ![FAST](https://img.shields.io/badge/HIGH_VELOCITY-F47719?style=flat-square&labelColor=17130E)
+### `04` // FIGMA → FLUTTER &nbsp; ![FAST](https://img.shields.io/badge/HIGH_VELOCITY-F47719?style=flat-square&labelColor=17130E)
 
 Rapid-turnaround engineering protocol translating complex design systems into clean, modular, state-managed Flutter & React applications.
 
-```text
-SPEC: Design Tokens + Clean Navigation + Cloud APIs -> Production Build
-```
-
 `FIGMA SYSTEMS` &nbsp; `STATE MANAGEMENT` &nbsp; `CI/CD`
 
-<sub>`STATUS: AVAILABLE FOR SELECT BUILDS`</sub>
+<sub>`AVAILABLE FOR SELECT BUILDS`</sub>
 
 </td>
 </tr>
@@ -231,7 +196,7 @@ SPEC: Design Tokens + Clean Navigation + Cloud APIs -> Production Build
 
 <br />
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,firebase,supabase,ts,nodejs,nextjs,js,git,github,figma&theme=dark&perline=6" alt="Flutter, Dart, Android Studio, Firebase, Supabase, TypeScript, Node.js, Next.js, JavaScript, Git, GitHub and Figma" />
+<img src="[https://skillicons.dev/icons?i=flutter,dart,androidstudio,firebase,supabase,ts,nodejs,nextjs,js,git,github,figma&theme=dark&perline=6](https://skillicons.dev/icons?i=flutter,dart,androidstudio,firebase,supabase,ts,nodejs,nextjs,js,git,github,figma&theme=dark&perline=6)" alt="Flutter, Dart, Android Studio, Firebase, Supabase, TypeScript, Node.js, Next.js, JavaScript, Git, GitHub and Figma" />
 
 <br /><br />
 
@@ -257,8 +222,8 @@ SPEC: Design Tokens + Clean Navigation + Cloud APIs -> Production Build
 
 <br />
 
-<a href="https://github.com/Muzammil0369?tab=overview"><img src="https://img.shields.io/badge/OPEN_LIVE_CONTRIBUTION_GRAPH-F47719?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white" alt="Open real GitHub contribution graph" /></a>
-<a href="https://github.com/Muzammil0369?tab=repositories"><img src="https://img.shields.io/badge/BROWSE_ALL_REPOSITORIES-F2C477?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white" alt="Explore repositories" /></a>
+<a href="[https://github.com/Muzammil0369?tab=overview](https://github.com/Muzammil0369?tab=overview)"><img src="[https://img.shields.io/badge/OPEN_LIVE_CONTRIBUTION_GRAPH-F47719?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white](https://img.shields.io/badge/OPEN_LIVE_CONTRIBUTION_GRAPH-F47719?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white)" alt="Open real GitHub contribution graph" /></a>
+<a href="[https://github.com/Muzammil0369?tab=repositories](https://github.com/Muzammil0369?tab=repositories)"><img src="[https://img.shields.io/badge/BROWSE_ALL_REPOSITORIES-F2C477?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white](https://img.shields.io/badge/BROWSE_ALL_REPOSITORIES-F2C477?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white)" alt="Explore repositories" /></a>
 
 <br /><br />
 
@@ -278,8 +243,8 @@ SPEC: Design Tokens + Clean Navigation + Cloud APIs -> Production Build
 
 <br />
 
-<a href="https://muzammil0369.github.io/mzappstudio-site/"><img src="https://img.shields.io/badge/ENTER_MZ_APP_STUDIO-F47719?style=for-the-badge&labelColor=17130E&logo=googlechrome&logoColor=white" alt="Explore MZ App Studio" /></a>
-<a href="mailto:mzappstudio@outlook.com"><img src="https://img.shields.io/badge/OPEN_DIRECT_CHANNEL-F2C477?style=for-the-badge&labelColor=17130E&logo=microsoftoutlook&logoColor=white" alt="Start a conversation" /></a>
+<a href="[https://muzammil0369.github.io/mzappstudio-site/](https://muzammil0369.github.io/mzappstudio-site/)"><img src="[https://img.shields.io/badge/ENTER_MZ_APP_STUDIO-F47719?style=for-the-badge&labelColor=17130E&logo=googlechrome&logoColor=white](https://img.shields.io/badge/ENTER_MZ_APP_STUDIO-F47719?style=for-the-badge&labelColor=17130E&logo=googlechrome&logoColor=white)" alt="Explore MZ App Studio" /></a>
+<a href="mailto:mzappstudio@outlook.com"><img src="[https://img.shields.io/badge/OPEN_DIRECT_CHANNEL-F2C477?style=for-the-badge&labelColor=17130E&logo=microsoftoutlook&logoColor=white](https://img.shields.io/badge/OPEN_DIRECT_CHANNEL-F2C477?style=for-the-badge&labelColor=17130E&logo=microsoftoutlook&logoColor=white)" alt="Start a conversation" /></a>
 
 <br /><br />
 
