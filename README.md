@@ -4,24 +4,24 @@
 
 <br /><br />
 
-<img src="[https://img.shields.io/badge/SYSTEM_STATUS-ONLINE-F47719?style=for-the-badge&labelColor=17130E](https://img.shields.io/badge/SYSTEM_STATUS-ONLINE-F47719?style=for-the-badge&labelColor=17130E)" alt="System Online" />
-<img src="[https://img.shields.io/badge/MODE-AI--NATIVE_ENGINEERING-F2C477?style=for-the-badge&labelColor=17130E](https://img.shields.io/badge/MODE-AI--NATIVE_ENGINEERING-F2C477?style=for-the-badge&labelColor=17130E)" alt="AI-Native Engineering" />
-<img src="[https://img.shields.io/badge/STUDIO-MZ_APP_STUDIO-D9A04C?style=for-the-badge&labelColor=17130E](https://img.shields.io/badge/STUDIO-MZ_APP_STUDIO-D9A04C?style=for-the-badge&labelColor=17130E)" alt="MZ App Studio" />
+<img src="https://img.shields.io/badge/SYSTEM_STATUS-ONLINE-F47719?style=for-the-badge&labelColor=17130E" alt="System Online" />
+<img src="https://img.shields.io/badge/MODE-AI_NATIVE_ENGINEERING-F2C477?style=for-the-badge&labelColor=17130E" alt="AI-Native Engineering" />
+<img src="https://img.shields.io/badge/STUDIO-MZ_APP_STUDIO-D9A04C?style=for-the-badge&labelColor=17130E" alt="MZ App Studio" />
 
 <br /><br />
 
-<a href="[https://muzammil0369.github.io/mzappstudio-site/](https://muzammil0369.github.io/mzappstudio-site/)"><img src="[https://img.shields.io/badge/01_//_PORTFOLIO-F47719?style=for-the-badge&labelColor=17130E&logo=googlechrome&logoColor=white](https://img.shields.io/badge/01_//_PORTFOLIO-F47719?style=for-the-badge&labelColor=17130E&logo=googlechrome&logoColor=white)" alt="Portfolio" /></a>
-<a href="[https://github.com/Muzammil0369](https://github.com/Muzammil0369)"><img src="[https://img.shields.io/badge/02_//_GITHUB-F2C477?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white](https://img.shields.io/badge/02_//_GITHUB-F2C477?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white)" alt="GitHub" /></a>
-<a href="[https://www.linkedin.com/in/muzammil-asif-66ba18382/](https://www.linkedin.com/in/muzammil-asif-66ba18382/)"><img src="[https://img.shields.io/badge/03_//_LINKEDIN-D9A04C?style=for-the-badge&labelColor=17130E&logo=linkedin&logoColor=white](https://img.shields.io/badge/03_//_LINKEDIN-D9A04C?style=for-the-badge&labelColor=17130E&logo=linkedin&logoColor=white)" alt="LinkedIn" /></a>
-<a href="mailto:mzappstudio@outlook.com"><img src="[https://img.shields.io/badge/04_//_TRANSMIT-17130E?style=for-the-badge&labelColor=17130E&logo=microsoftoutlook&logoColor=F2C477](https://img.shields.io/badge/04_//_TRANSMIT-17130E?style=for-the-badge&labelColor=17130E&logo=microsoftoutlook&logoColor=F2C477)" alt="Contact" /></a>
+<a href="https://muzammil0369.github.io/mzappstudio-site/"><img src="https://img.shields.io/badge/01_%E2%80%94_PORTFOLIO-F47719?style=for-the-badge&labelColor=17130E&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://github.com/Muzammil0369"><img src="https://img.shields.io/badge/02_%E2%80%94_GITHUB-F2C477?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/muzammil-asif-66ba18382/"><img src="https://img.shields.io/badge/03_%E2%80%94_LINKEDIN-D9A04C?style=for-the-badge&labelColor=17130E&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:mzappstudio@outlook.com"><img src="https://img.shields.io/badge/04_%E2%80%94_CONTACT-17130E?style=for-the-badge&labelColor=17130E&logo=microsoftoutlook&logoColor=F2C477" alt="Contact" /></a>
 
 <br /><br />
 
-<img src="[https://komarev.com/ghpvc/?username=Muzammil0369&style=flat-square&color=F47719&labelColor=17130E&label=TELEMETRY+VIEWS](https://komarev.com/ghpvc/?username=Muzammil0369&style=flat-square&color=F47719&labelColor=17130E&label=TELEMETRY+VIEWS)" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Muzammil0369&style=flat-square&color=F47719&labelColor=17130E&label=PROFILE+VIEWS" alt="Profile views" />
 &nbsp;
-<img src="[https://img.shields.io/github/followers/Muzammil0369?style=flat-square&color=F47719&labelColor=17130E&label=NETWORK+NODES](https://img.shields.io/github/followers/Muzammil0369?style=flat-square&color=F47719&labelColor=17130E&label=NETWORK+NODES)" alt="Followers" />
+<img src="https://img.shields.io/github/followers/Muzammil0369?style=flat-square&color=F47719&labelColor=17130E&label=FOLLOWERS" alt="Followers" />
 &nbsp;
-<img src="[https://img.shields.io/github/stars/Muzammil0369?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=F47719&labelColor=17130E&label=STAR+SIGNALS](https://img.shields.io/github/stars/Muzammil0369?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=F47719&labelColor=17130E&label=STAR+SIGNALS)" alt="GitHub stars" />
+<img src="https://img.shields.io/github/stars/Muzammil0369?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=F47719&labelColor=17130E&label=STARS" alt="GitHub stars" />
 
 </div>
 
@@ -114,14 +114,14 @@ I architect and ship production software end-to-end — fusing pixel-exact UI sy
 
 <div align="center">
 
-<img src="[https://img.shields.io/badge/FLUTTER-17130E?style=flat-square&logo=flutter&logoColor=F2C477](https://img.shields.io/badge/FLUTTER-17130E?style=flat-square&logo=flutter&logoColor=F2C477)" alt="Flutter" />
-<img src="[https://img.shields.io/badge/DART-17130E?style=flat-square&logo=dart&logoColor=F2C477](https://img.shields.io/badge/DART-17130E?style=flat-square&logo=dart&logoColor=F2C477)" alt="Dart" />
-<img src="[https://img.shields.io/badge/FIREBASE-17130E?style=flat-square&logo=firebase&logoColor=F2C477](https://img.shields.io/badge/FIREBASE-17130E?style=flat-square&logo=firebase&logoColor=F2C477)" alt="Firebase" />
-<img src="[https://img.shields.io/badge/SUPABASE-17130E?style=flat-square&logo=supabase&logoColor=F2C477](https://img.shields.io/badge/SUPABASE-17130E?style=flat-square&logo=supabase&logoColor=F2C477)" alt="Supabase" />
+<img src="https://img.shields.io/badge/FLUTTER-17130E?style=flat-square&logo=flutter&logoColor=F2C477" alt="Flutter" />
+<img src="https://img.shields.io/badge/DART-17130E?style=flat-square&logo=dart&logoColor=F2C477" alt="Dart" />
+<img src="https://img.shields.io/badge/FIREBASE-17130E?style=flat-square&logo=firebase&logoColor=F2C477" alt="Firebase" />
+<img src="https://img.shields.io/badge/SUPABASE-17130E?style=flat-square&logo=supabase&logoColor=F2C477" alt="Supabase" />
 
 <br /><br />
 
-<a href="[https://github.com/Muzammil0369/saloon_app](https://github.com/Muzammil0369/saloon_app)"><img src="[https://img.shields.io/badge/INSPECT_SALONIFY_SOURCE-F47719?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white](https://img.shields.io/badge/INSPECT_SALONIFY_SOURCE-F47719?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white)" alt="Explore Salonify repository" /></a>
+<a href="https://github.com/Muzammil0369/saloon_app"><img src="https://img.shields.io/badge/EXPLORE_THE_FLAGSHIP-F47719?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white" alt="Explore Salonify repository" /></a>
 
 </div>
 
@@ -169,7 +169,7 @@ Independent product engineering studio shipping mobile apps, web systems, and AI
 
 `PRODUCT ARCHITECTURE` &nbsp; `FLUTTER` &nbsp; `WEB`
 
-<a href="[https://muzammil0369.github.io/mzappstudio-site/](https://muzammil0369.github.io/mzappstudio-site/)">LAUNCH STUDIO PORTAL ↗</a>
+<a href="https://muzammil0369.github.io/mzappstudio-site/">LAUNCH STUDIO PORTAL ↗</a>
 
 </td>
 <td width="50%" valign="top">
@@ -196,7 +196,16 @@ Rapid-turnaround engineering protocol translating complex design systems into cl
 
 <br />
 
-<img src="[https://skillicons.dev/icons?i=flutter,dart,androidstudio,firebase,supabase,ts,nodejs,nextjs,js,git,github,figma&theme=dark&perline=6](https://skillicons.dev/icons?i=flutter,dart,androidstudio,firebase,supabase,ts,nodejs,nextjs,js,git,github,figma&theme=dark&perline=6)" alt="Flutter, Dart, Android Studio, Firebase, Supabase, TypeScript, Node.js, Next.js, JavaScript, Git, GitHub and Figma" />
+<img src="https://img.shields.io/badge/Flutter-17130E?style=for-the-badge&logo=flutter&logoColor=F2C477" alt="Flutter" />
+<img src="https://img.shields.io/badge/Dart-17130E?style=for-the-badge&logo=dart&logoColor=F2C477" alt="Dart" />
+<img src="https://img.shields.io/badge/Gemini_API-17130E?style=for-the-badge&logo=googlegemini&logoColor=F47719" alt="Gemini API" />
+<img src="https://img.shields.io/badge/Firebase-17130E?style=for-the-badge&logo=firebase&logoColor=F2C477" alt="Firebase" />
+<img src="https://img.shields.io/badge/Supabase-17130E?style=for-the-badge&logo=supabase&logoColor=F2C477" alt="Supabase" />
+<img src="https://img.shields.io/badge/Next.js-17130E?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/TypeScript-17130E?style=for-the-badge&logo=typescript&logoColor=F2C477" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-17130E?style=for-the-badge&logo=react&logoColor=F2C477" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-17130E?style=for-the-badge&logo=nodedotjs&logoColor=F2C477" alt="Node.js" />
+<img src="https://img.shields.io/badge/Figma-17130E?style=for-the-badge&logo=figma&logoColor=F47719" alt="Figma" />
 
 <br /><br />
 
@@ -222,8 +231,8 @@ Rapid-turnaround engineering protocol translating complex design systems into cl
 
 <br />
 
-<a href="[https://github.com/Muzammil0369?tab=overview](https://github.com/Muzammil0369?tab=overview)"><img src="[https://img.shields.io/badge/OPEN_LIVE_CONTRIBUTION_GRAPH-F47719?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white](https://img.shields.io/badge/OPEN_LIVE_CONTRIBUTION_GRAPH-F47719?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white)" alt="Open real GitHub contribution graph" /></a>
-<a href="[https://github.com/Muzammil0369?tab=repositories](https://github.com/Muzammil0369?tab=repositories)"><img src="[https://img.shields.io/badge/BROWSE_ALL_REPOSITORIES-F2C477?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white](https://img.shields.io/badge/BROWSE_ALL_REPOSITORIES-F2C477?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white)" alt="Explore repositories" /></a>
+<a href="https://github.com/Muzammil0369?tab=overview"><img src="https://img.shields.io/badge/OPEN_LIVE_CONTRIBUTION_GRAPH-F47719?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white" alt="Open real GitHub contribution graph" /></a>
+<a href="https://github.com/Muzammil0369?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-F2C477?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white" alt="Explore repositories" /></a>
 
 <br /><br />
 
@@ -243,8 +252,8 @@ Rapid-turnaround engineering protocol translating complex design systems into cl
 
 <br />
 
-<a href="[https://muzammil0369.github.io/mzappstudio-site/](https://muzammil0369.github.io/mzappstudio-site/)"><img src="[https://img.shields.io/badge/ENTER_MZ_APP_STUDIO-F47719?style=for-the-badge&labelColor=17130E&logo=googlechrome&logoColor=white](https://img.shields.io/badge/ENTER_MZ_APP_STUDIO-F47719?style=for-the-badge&labelColor=17130E&logo=googlechrome&logoColor=white)" alt="Explore MZ App Studio" /></a>
-<a href="mailto:mzappstudio@outlook.com"><img src="[https://img.shields.io/badge/OPEN_DIRECT_CHANNEL-F2C477?style=for-the-badge&labelColor=17130E&logo=microsoftoutlook&logoColor=white](https://img.shields.io/badge/OPEN_DIRECT_CHANNEL-F2C477?style=for-the-badge&labelColor=17130E&logo=microsoftoutlook&logoColor=white)" alt="Start a conversation" /></a>
+<a href="https://muzammil0369.github.io/mzappstudio-site/"><img src="https://img.shields.io/badge/EXPLORE_MZ_APP_STUDIO-F47719?style=for-the-badge&labelColor=17130E&logo=googlechrome&logoColor=white" alt="Explore MZ App Studio" /></a>
+<a href="mailto:mzappstudio@outlook.com"><img src="https://img.shields.io/badge/START_A_CONVERSATION-F2C477?style=for-the-badge&labelColor=17130E&logo=microsoftoutlook&logoColor=white" alt="Start a conversation" /></a>
 
 <br /><br />
 
