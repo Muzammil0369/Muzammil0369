@@ -4,7 +4,7 @@
 
 <br />
 
-<sub><b>INDEPENDENT PRODUCT ENGINEERING STUDIO</b> &nbsp;·&nbsp; FLUTTER &nbsp;·&nbsp; FULL-STACK &nbsp;·&nbsp; DIGITAL PRODUCTS</sub>
+<sub><b>AI-FIRST PRODUCT ENGINEERING STUDIO</b> &nbsp;·&nbsp; FLUTTER &nbsp;·&nbsp; FULL-STACK &nbsp;·&nbsp; APPLIED AI SYSTEMS</sub>
 
 <br /><br />
 
@@ -15,7 +15,7 @@
 
 <br /><br />
 
-<img src="https://komarev.com/ghpvc/?username=Muzammil0369&style=flat-square&color=F47719&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Muzammil0369&style=flat-square&color=F47719&labelColor=17130E&label=PROFILE+VIEWS" alt="Profile views" />
 &nbsp;
 <img src="https://img.shields.io/github/followers/Muzammil0369?style=flat-square&color=F47719&labelColor=17130E&label=FOLLOWERS" alt="Followers" />
 &nbsp;
@@ -27,29 +27,37 @@
 
 <table>
 <tr>
-<td width="62%" valign="middle">
+<td width="60%" valign="top">
 
 ## MUZAMMIL ASIF
 
-### I build products, not just screens.
+### Engineering intelligent products, not just screens.
 
-Flutter & Full-Stack App Developer · Founder, MZ App Studio
+Flutter, Full-Stack & Applied AI Developer · Founder, **MZ App Studio**
 
-I turn ideas into useful digital products — from thoughtful interfaces to production-minded applications. My work moves across the complete product journey: understanding the problem, shaping the experience, engineering the application, connecting services, and preparing it for release.
+I architect and ship production software end-to-end — translating Figma designs, complex business workflows, and LLM capabilities into fast mobile and web applications. Every build focuses on clean architecture, real-time data pipelines, and release-ready polish.
+
+<br />
+
+```text
+> stack.core    : Flutter · Dart · Next.js · TypeScript · React
+> stack.cloud   : Firebase · Cloud Firestore · Supabase · Node.js
+> stack.ai      : Gemini API · Structured LLM Pipelines · Agentic Workflows
+```
 
 </td>
-<td width="38%" valign="middle">
+<td width="40%" valign="top">
 
-**CURRENT FOCUS**
+**ACTIVE SYSTEM FOCUS**
 
-- Cross-platform app engineering
-- Product architecture & backend systems
-- Practical AI integrations
-- UI/UX translated into working software
+- **Applied AI Engineering** — Integrating Gemini & structured LLM outputs into mobile and web apps
+- **Cross-Platform Craft** — Pixel-accurate Figma-to-Flutter architectures with smooth state & navigation
+- **Multi-Role Backends** — Real-time booking, role-based access, and scalable cloud schemas
+- **Rapid Product Shipping** — From zero-to-one MVP architecture to store and web deployment
 
-**STUDIO PRINCIPLE**
+**STUDIO DIRECTIVE**
 
-*Build with clarity. Innovate with purpose. Scale with confidence.*
+*Build with clarity. Automate with intelligence. Scale with confidence.*
 
 </td>
 </tr>
@@ -63,15 +71,15 @@ I turn ideas into useful digital products — from thoughtful interfaces to prod
 
 <div align="center">
 
-<sub>01 &nbsp; / &nbsp; FLAGSHIP PRODUCT</sub>
+<sub>01 &nbsp; / &nbsp; FLAGSHIP ECOSYSTEM</sub>
 
 # SALONIFY
 
-**A connected salon discovery, booking & management ecosystem.**
+**Multi-role salon discovery, real-time booking & partner operations platform.**
 
 </div>
 
-Salonify is my flagship product: a multi-role platform bringing customers, salon owners, and administrators into one connected experience.
+Salonify unifies customers, salon owners, and web administrators inside a single synchronized architecture — pairing high-speed mobile discovery with real-time slot availability and business analytics.
 
 <div align="center">
 <img src="./assets/salonify-ecosystem.svg" width="100%" alt="Salonify product ecosystem connecting customers, salon partners and administration" />
@@ -81,24 +89,22 @@ Salonify is my flagship product: a multi-role platform bringing customers, salon
 <tr>
 <td width="50%" valign="top">
 
-**CUSTOMER APP**
+**CUSTOMER EXPERIENCE**
 
-- Discover and search nearby salons
-- Explore salon services and ratings
-- Find urgent appointment availability
-- Save favourite salons and addresses
-- Manage bookings and profile preferences
+- Location-aware salon discovery and service browsing
+- Real-time urgent appointment slot search
+- Saved salons, addresses, and booking history
+- Streamlined checkout and profile preferences
 
 </td>
 <td width="50%" valign="top">
 
-**SALON & ADMIN OPERATIONS**
+**PARTNER & ADMIN ENGINE**
 
-- Salon owner dashboard
-- Appointment and service management
-- Pricing, staff and customer workflows
-- Earnings and business insights
-- Web-based administration
+- Dedicated salon owner operations dashboard
+- Dynamic service, pricing, and staff scheduling
+- Automated booking state and customer workflows
+- Earnings telemetry and web-based admin controls
 
 </td>
 </tr>
@@ -120,7 +126,7 @@ Salonify is my flagship product: a multi-role platform bringing customers, salon
 ---
 
 <div align="center">
-<sub>02 &nbsp; / &nbsp; SELECTED WORK</sub>
+<sub>02 &nbsp; / &nbsp; SELECTED BUILDS & AI LAB</sub>
 
 # PRODUCTS & EXPERIMENTS
 </div>
@@ -129,46 +135,48 @@ Salonify is my flagship product: a multi-role platform bringing customers, salon
 <tr>
 <td width="50%" valign="top">
 
-### INFLUXBRIDGE
+### CUREAI &nbsp; `AI HEALTH`
 
-A fintech and creator-business marketplace connecting companies, influencers, and agency workflows through dedicated experiences.
+An AI-powered wellness assistant leveraging the **Gemini API** to transform raw user health inputs into structured, actionable guidance and clean mobile workflows.
 
-<code>NEXT.JS</code> &nbsp; <code>TYPESCRIPT</code> &nbsp; <code>SUPABASE</code>
+<code>FLUTTER</code> &nbsp; <code>DART</code> &nbsp; <code>GEMINI API</code> &nbsp; <code>STRUCTURED AI</code>
 
-<a href="https://github.com/Muzammil0369/influxbridge">VIEW PROJECT ↗</a>
+<sub>PRIVATE REPOSITORY · ACTIVE R&D</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### CUREAI
+### INFLUXBRIDGE &nbsp; `FINTECH × CREATOR`
 
-An AI-assisted health project exploring how user-provided wellness information can be organized into clear, structured guidance.
+A multi-sided marketplace connecting brands, creators, and agency pipelines through role-specific dashboards and automated operational workflows.
 
-<code>FLUTTER</code> &nbsp; <code>DART</code> &nbsp; <code>GEMINI API</code>
+<code>NEXT.JS</code> &nbsp; <code>TYPESCRIPT</code> &nbsp; <code>SUPABASE</code>
 
-<sub>PRIVATE PROJECT</sub>
+<a href="https://github.com/Muzammil0369/influxbridge">VIEW REPOSITORY ↗</a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### MZ APP STUDIO
+### MZ APP STUDIO &nbsp; `VENTURE LAB`
 
-My independent studio identity for building digital products, mobile applications, and technology-led ideas.
+Independent product studio shipping mobile applications, web platforms, and AI-enabled tools from initial Figma system to production release.
 
-<code>PRODUCT DESIGN</code> &nbsp; <code>MOBILE APPS</code> &nbsp; <code>FLUTTER</code>
+<code>PRODUCT ARCHITECTURE</code> &nbsp; <code>FLUTTER</code> &nbsp; <code>WEB</code>
 
-<a href="https://muzammil0369.github.io/mzappstudio-site/">VISIT THE STUDIO ↗</a>
+<a href="https://muzammil0369.github.io/mzappstudio-site/">VISIT STUDIO SITE ↗</a>
 
 </td>
 <td width="50%" valign="top">
 
-### THE WAY I WORK
+### AI-ACCELERATED DELIVERY &nbsp; `WORKFLOW`
 
-From early product thinking to polished interfaces, backend integrations, testing, and release preparation — with an emphasis on useful outcomes.
+Combining deterministic engineering with LLM-assisted prototyping, automated QA, and clean modular architecture for fast turnaround launches.
 
-<code>DISCOVER</code> &nbsp; <code>DESIGN</code> &nbsp; <code>BUILD</code> &nbsp; <code>SHIP</code>
+<code>FIGMA → FLUTTER</code> &nbsp; <code>API DESIGN</code> &nbsp; <code>CI/CD</code>
+
+<sub>OPEN FOR COLLABORATION</sub>
 
 </td>
 </tr>
@@ -177,45 +185,51 @@ From early product thinking to polished interfaces, backend integrations, testin
 ---
 
 <div align="center">
-<sub>03 &nbsp; / &nbsp; ENGINEERING TOOLKIT</sub>
+<sub>03 &nbsp; / &nbsp; TECHNICAL ARCHITECTURE & STACK</sub>
 
-# TECHNOLOGIES I WORK WITH
+# ENGINEERING TOOLKIT
 
 <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,firebase,supabase,ts,nodejs,nextjs,js,git,github,figma&theme=dark&perline=6" alt="Flutter, Dart, Android Studio, Firebase, Supabase, TypeScript, Node.js, Next.js, JavaScript, Git, GitHub and Figma" />
 
-<br />
+<br /><br />
 
+<img src="https://img.shields.io/badge/AI_&_LLMS-GEMINI%20API%20%2F%20PROMPT%20SYSTEMS-17130E?style=flat-square&labelColor=F47719" alt="AI and LLMs" />
 <img src="https://img.shields.io/badge/MOBILE-FLUTTER%20%2F%20DART-17130E?style=flat-square&labelColor=9A5A1C" alt="Mobile development" />
 <img src="https://img.shields.io/badge/BACKEND-FIREBASE%20%2F%20SUPABASE-17130E?style=flat-square&labelColor=9A5A1C" alt="Backend development" />
-<img src="https://img.shields.io/badge/WEB-TYPESCRIPT%20%2F%20NODE-17130E?style=flat-square&labelColor=9A5A1C" alt="Web development" />
-<img src="https://img.shields.io/badge/DESIGN-FIGMA-17130E?style=flat-square&labelColor=9A5A1C" alt="Design" />
+<img src="https://img.shields.io/badge/WEB-NEXT.JS%20%2F%20TYPESCRIPT-17130E?style=flat-square&labelColor=9A5A1C" alt="Web development" />
+<img src="https://img.shields.io/badge/DESIGN-FIGMA%20SYSTEMS-17130E?style=flat-square&labelColor=9A5A1C" alt="Design" />
 
 </div>
 
 ---
 
 <div align="center">
-<sub>04 &nbsp; / &nbsp; OPEN SOURCE FOOTPRINT</sub>
+<sub>04 &nbsp; / &nbsp; TELEMETRY & OPEN SOURCE</sub>
 
-# GITHUB ACTIVITY
+# GITHUB ACTIVITY & REPOSITORIES
 
-**The real contribution calendar lives on GitHub — not inside a static README image.**
+**Live commit history, private/public contributions, and repository telemetry on GitHub.**
+
+<br />
 
 <a href="https://github.com/Muzammil0369?tab=overview"><img src="https://img.shields.io/badge/OPEN_LIVE_CONTRIBUTION_GRAPH-F47719?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white" alt="Open real GitHub contribution graph" /></a>
 <a href="https://github.com/Muzammil0369?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-F2C477?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white" alt="Explore repositories" /></a>
 
 <br /><br />
 
-<sub>Opens GitHub's native Overview with its year selector, contribution calendar, and activity timeline.</sub>
+<sub>Inspect full commit cadence, year-by-year activity timelines, and pinned source code directly on GitHub.</sub>
+
 </div>
 
 ---
 
 <div align="center">
 
-# LET'S BUILD SOMETHING USEFUL.
+# LET'S BUILD SOMETHING INTELLIGENT.
 
-**Have an idea worth turning into a product?**
+**Have a product idea, Figma design, or AI workflow ready to ship?**
+
+<br />
 
 <a href="https://muzammil0369.github.io/mzappstudio-site/"><img src="https://img.shields.io/badge/EXPLORE_MZ_APP_STUDIO-F47719?style=for-the-badge&labelColor=17130E&logo=googlechrome&logoColor=white" alt="Explore MZ App Studio" /></a>
 <a href="mailto:mzappstudio@outlook.com"><img src="https://img.shields.io/badge/START_A_CONVERSATION-F2C477?style=for-the-badge&labelColor=17130E&logo=microsoftoutlook&logoColor=white" alt="Start a conversation" /></a>
