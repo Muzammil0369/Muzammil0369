@@ -1,67 +1,126 @@
 <div align="center">
-  <!-- Coded Hero Banner with Shady Bottom Overlay -->
-  <img src="./hero.svg" alt="Muzammil Asif — MZ App Studio" width="100%" />
 
-  <br /><br />
+<img src="./assets/banner.webp" alt="MZ App Studio — Build, Innovate, Scale" width="100%" />
 
-  <!-- Working Social & Portfolio Buttons -->
-  <p>
-    <a href="https://github.io">
-      <img src="https://shields.io" alt="Portfolio" />
-    </a>
-    <a href="https://linkedin.com">
-      <img src="https://shields.io" alt="LinkedIn" />
-    </a>
-    <a href="mailto:mzappstudio@outlook.com">
-      <img src="https://shields.io" alt="Email" />
-    </a>
-  </p>
+<br />
 
-  <!-- Real-Time Profile Counter -->
-  <p>
-    <img src="https://komarev.com" alt="Profile Views" />
-    <img src="https://shields.io" alt="Followers" />
-  </p>
+### MUZAMMIL ASIF
+**Flutter & Full-Stack App Developer · Founder, MZ App Studio**
+
+*I turn ideas into useful digital products — from thoughtful interfaces to production-minded applications.*
+
+<br />
+
+<a href="https://github.com/Muzammil0369">
+  <img src="https://img.shields.io/badge/GitHub-Muzammil0369-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/muzammil-asif-66ba18382/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-171717?style=for-the-badge&logo=linkedin&logoColor=D6B77A" alt="LinkedIn" />
+</a>
+<a href="mailto:mzappstudio@outlook.com">
+  <img src="https://img.shields.io/badge/Email-Get_in_touch-171717?style=for-the-badge&logo=microsoftoutlook&logoColor=D6B77A" alt="Email" />
+</a>
+
+<br /><br />
+
+<img src="https://komarev.com/ghpvc/?username=Muzammil0369&style=flat-square&color=D6B77A&label=PROFILE+VIEWS" alt="Profile views" />
+
 </div>
 
 ---
 
-### 🚀 Flagship Engineering & App Case Studies
+## About
 
-| Project | Product Overview & Architecture | Core Stack | Access |
-| :--- | :--- | :--- | :--- |
-| **[Salonify (`saloon_app`)](https://github.com)** | Multi-role salon booking ecosystem featuring a **Customer App**, **Salon Owner Dashboard**, and **Web Admin Panel**. | `Flutter` `Dart` `Firebase` `Supabase` | [![Repo](https://shields.io)](https://github.com) |
-| **[InfluxBridge (`influxbridge`)](https://github.com)** | Backend data-bridging engine designed for reliable API routing and service integration. | `TypeScript` `Node.js` `REST APIs` | [![Repo](https://shields.io)](https://github.com) |
-| **CureAi** | AI-powered health assistant converting user symptom & wellness inputs into structured guidance. | `Flutter` `Dart` `Gemini API` | ![Private](https://shields.io) |
-| **[MZ App Studio](https://github.io)** | Studio storefront offering **48-Hour MVP Sprints**, Figma-to-Flutter builds, and release-ready APK/AAB pipelines. | `HTML5` `CSS3` `Responsive UI` | [![Live](https://shields.io)](https://github.io) |
+I’m a software developer focused on building cross-platform apps and full-stack products. I enjoy working across the product lifecycle — understanding the problem, shaping the user experience, building the application, connecting services, and preparing it for release.
 
----
+- **Primary focus:** Flutter, Dart, mobile product development
+- **Backend & data:** Firebase, Supabase, REST APIs
+- **Also exploring:** TypeScript, Node.js, AI integrations
+- **Studio:** MZ App Studio — *Build · Innovate · Scale*
 
-### 🛠️ Production Tech Stack
+## Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Salonify</h3>
+      <p>A multi-role salon booking and management ecosystem, bringing customers, salon owners, and administrators into one product.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-222222?style=flat-square&logo=flutter&logoColor=D6B77A" />
+        <img src="https://img.shields.io/badge/Dart-222222?style=flat-square&logo=dart&logoColor=D6B77A" />
+        <img src="https://img.shields.io/badge/Firebase-222222?style=flat-square&logo=firebase&logoColor=D6B77A" />
+        <img src="https://img.shields.io/badge/Supabase-222222?style=flat-square&logo=supabase&logoColor=D6B77A" />
+      </p>
+      <a href="https://github.com/Muzammil0369/saloon_app"><strong>Explore repository →</strong></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>InfluxBridge</h3>
+      <p>A fintech and creator-business marketplace concept connecting companies, influencers, and agency workflows through dedicated experiences.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-222222?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-222222?style=flat-square&logo=typescript&logoColor=D6B77A" />
+        <img src="https://img.shields.io/badge/Supabase-222222?style=flat-square&logo=supabase&logoColor=D6B77A" />
+      </p>
+      <a href="https://github.com/Muzammil0369/influxbridge"><strong>Explore repository →</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>CureAi</h3>
+      <p>An AI-assisted health project exploring how user-provided wellness information can be organized into helpful, structured guidance.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-222222?style=flat-square&logo=flutter&logoColor=D6B77A" />
+        <img src="https://img.shields.io/badge/Gemini_API-222222?style=flat-square&logo=googlegemini&logoColor=D6B77A" />
+      </p>
+      <em>Private project</em>
+    </td>
+    <td width="50%" valign="top">
+      <h3>MZ App Studio</h3>
+      <p>My independent studio identity for building digital products, mobile applications, and technology-led ideas.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Product_Building-222222?style=flat-square&logo=rocket&logoColor=D6B77A" />
+        <img src="https://img.shields.io/badge/Mobile_Apps-222222?style=flat-square&logo=android&logoColor=D6B77A" />
+      </p>
+      <em>Build · Innovate · Scale</em>
+    </td>
+  </tr>
+</table>
+
+## Technology
 
 <div align="center">
-  <img src="https://shields.io" alt="Flutter" />
-  <img src="https://shields.io" alt="Dart" />
-  <img src="https://shields.io" alt="Android" />
-  <img src="https://shields.io" alt="Firebase" />
-  <img src="https://shields.io" alt="Supabase" />
-  <img src="https://shields.io" alt="TypeScript" />
-  <img src="https://shields.io" alt="Gemini AI" />
-  <img src="https://shields.io" alt="Figma" />
-  <img src="https://shields.io" alt="Git" />
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,firebase,supabase,ts,js,nodejs,nextjs,git,github,figma&theme=dark&perline=6" alt="Technology stack" />
+
+</div>
+
+## GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Muzammil0369&show_icons=true&hide_border=true&bg_color=00000000&title_color=D6B77A&icon_color=D6B77A&text_color=C9CDD3&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muzammil0369&layout=compact&hide_border=true&bg_color=00000000&title_color=D6B77A&text_color=C9CDD3" alt="Most used languages" />
+
+<br />
+
+<img width="72%" src="https://streak-stats.demolab.com?user=Muzammil0369&hide_border=true&background=00000000&ring=D6B77A&fire=D6B77A&currStreakLabel=D6B77A&sideLabels=C9CDD3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B929C" alt="GitHub contribution streak" />
+
+<br />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Muzammil0369&bg_color=00000000&color=C9CDD3&line=D6B77A&point=FFFFFF&area=true&area_color=D6B77A&hide_border=true" alt="Contribution activity graph" />
+
 </div>
 
 ---
 
-### 📈 Real-Time Engineering Activity & Graphs
-
 <div align="center">
-  <!-- Real-Time Contribution Wave Graph (MZ Orange Theme) -->
-  <img src="https://vercel.app" width="100%" alt="Contribution Graph" />
 
-  <br />
+### BUILD · INNOVATE · SCALE
 
-  <!-- Live Streak & Top Languages -->
-  <img height="175em" src="https://demolab.com" alt="GitHub Streak" />
-  <img height="175em" src="https://vercel.app" alt="Top Languages" />
+**Have an idea worth building? Let's connect.**
+
+<a href="mailto:mzappstudio@outlook.com">mzappstudio@outlook.com</a>
+
+<sub>Designed with intention by Muzammil Asif · MZ App Studio</sub>
+
 </div>
