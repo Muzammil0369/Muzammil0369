@@ -2,24 +2,26 @@
 
 <img src="./assets/banner.webp" alt="MZ App Studio — Build · Innovate · Scale" width="100%" />
 
-<br />
+<br /><br />
 
-<sub><b>AI-FIRST PRODUCT ENGINEERING STUDIO</b> &nbsp;·&nbsp; FLUTTER &nbsp;·&nbsp; FULL-STACK &nbsp;·&nbsp; APPLIED AI SYSTEMS</sub>
+<img src="https://img.shields.io/badge/SYSTEM_STATUS-ONLINE-F47719?style=for-the-badge&labelColor=17130E" alt="System Online" />
+<img src="https://img.shields.io/badge/MODE-AI--NATIVE_ENGINEERING-F2C477?style=for-the-badge&labelColor=17130E" alt="AI-Native Engineering" />
+<img src="https://img.shields.io/badge/STUDIO-MZ_APP_STUDIO-D9A04C?style=for-the-badge&labelColor=17130E" alt="MZ App Studio" />
 
 <br /><br />
 
-<a href="https://muzammil0369.github.io/mzappstudio-site/"><img src="https://img.shields.io/badge/01%20%E2%80%94%20PORTFOLIO-F47719?style=for-the-badge&labelColor=17130E&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://github.com/Muzammil0369"><img src="https://img.shields.io/badge/02%20%E2%80%94%20GITHUB-F2C477?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/muzammil-asif-66ba18382/"><img src="https://img.shields.io/badge/03%20%E2%80%94%20LINKEDIN-D9A04C?style=for-the-badge&labelColor=17130E&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:mzappstudio@outlook.com"><img src="https://img.shields.io/badge/04%20%E2%80%94%20CONTACT-17130E?style=for-the-badge&labelColor=17130E&logo=microsoftoutlook&logoColor=F2C477" alt="Contact" /></a>
+<a href="https://muzammil0369.github.io/mzappstudio-site/"><img src="https://img.shields.io/badge/01_//_PORTFOLIO-F47719?style=for-the-badge&labelColor=17130E&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://github.com/Muzammil0369"><img src="https://img.shields.io/badge/02_//_GITHUB-F2C477?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/muzammil-asif-66ba18382/"><img src="https://img.shields.io/badge/03_//_LINKEDIN-D9A04C?style=for-the-badge&labelColor=17130E&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:mzappstudio@outlook.com"><img src="https://img.shields.io/badge/04_//_TRANSMIT-17130E?style=for-the-badge&labelColor=17130E&logo=microsoftoutlook&logoColor=F2C477" alt="Contact" /></a>
 
 <br /><br />
 
-<img src="https://komarev.com/ghpvc/?username=Muzammil0369&style=flat-square&color=F47719&labelColor=17130E&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Muzammil0369&style=flat-square&color=F47719&labelColor=17130E&label=TELEMETRY+VIEWS" alt="Profile views" />
 &nbsp;
-<img src="https://img.shields.io/github/followers/Muzammil0369?style=flat-square&color=F47719&labelColor=17130E&label=FOLLOWERS" alt="Followers" />
+<img src="https://img.shields.io/github/followers/Muzammil0369?style=flat-square&color=F47719&labelColor=17130E&label=NETWORK+NODES" alt="Followers" />
 &nbsp;
-<img src="https://img.shields.io/github/stars/Muzammil0369?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=F47719&labelColor=17130E&label=STARS" alt="GitHub stars" />
+<img src="https://img.shields.io/github/stars/Muzammil0369?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=F47719&labelColor=17130E&label=STAR+SIGNALS" alt="GitHub stars" />
 
 </div>
 
@@ -27,84 +29,103 @@
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="58%" valign="top">
 
-## MUZAMMIL ASIF
+### `[00]` OPERATOR // MUZAMMIL ASIF
 
-### Engineering intelligent products, not just screens.
+**Engineering intelligent products, not static screens.**
 
-Flutter, Full-Stack & Applied AI Developer · Founder, **MZ App Studio**
+Flutter, Full-Stack & Applied AI Engineer · Founder, **MZ App Studio**
 
-I architect and ship production software end-to-end — translating Figma designs, complex business workflows, and LLM capabilities into fast mobile and web applications. Every build focuses on clean architecture, real-time data pipelines, and release-ready polish.
+I architect and deploy autonomous, high-craft digital products from zero to production — fusing pixel-accurate UI systems, real-time cloud backends, and structured LLM pipelines into fast mobile and web software.
 
-<br />
+```yaml
+IDENTITY:
+  handle: "@Muzammil0369"
+  studio: "MZ App Studio"
+  mission: "Figma + Cloud + Applied AI -> Production Apps"
 
-```text
-> stack.core    : Flutter · Dart · Next.js · TypeScript · React
-> stack.cloud   : Firebase · Cloud Firestore · Supabase · Node.js
-> stack.ai      : Gemini API · Structured LLM Pipelines · Agentic Workflows
+EXECUTION_PIPELINE:
+  01_ARCHITECT: "System design, data modeling & role-based schemas"
+  02_SYNTHESIZE: "Pixel-exact Flutter & Next.js interface engineering"
+  03_AUGMENT: "Gemini API, structured outputs & intelligent workflows"
+  04_DEPLOY: "Zero-to-one release, telemetry & production scaling"
 ```
 
 </td>
-<td width="40%" valign="top">
+<td width="42%" valign="top">
 
-**ACTIVE SYSTEM FOCUS**
+### `[SYS]` ACTIVE DIRECTIVES
 
-- **Applied AI Engineering** — Integrating Gemini & structured LLM outputs into mobile and web apps
-- **Cross-Platform Craft** — Pixel-accurate Figma-to-Flutter architectures with smooth state & navigation
-- **Multi-Role Backends** — Real-time booking, role-based access, and scalable cloud schemas
-- **Rapid Product Shipping** — From zero-to-one MVP architecture to store and web deployment
+```text
+┌──────────────────────────────────────────┐
+│  CORE KERNEL // 2026                     │
+├──────────────────────────────────────────┤
+│  [+] Applied AI & LLM Pipelines          │
+│  [+] Figma -> Flutter High-Speed Builds  │
+│  [+] Multi-Role SaaS & Booking Engines   │
+│  [+] Real-Time Firebase / Supabase Sync  │
+│  [+] Full-Stack Next.js & TypeScript     │
+└──────────────────────────────────────────┘
+```
 
-**STUDIO DIRECTIVE**
+> **STUDIO AXIOM**
+> *Build with precision. Automate with intelligence. Scale without friction.*
 
-*Build with clarity. Automate with intelligence. Scale with confidence.*
+<br />
+
+`LATENCY: LOW` &nbsp;·&nbsp; `BUILD: DETERMINISTIC` &nbsp;·&nbsp; `STATUS: OPEN TO COLLAB`
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-<img src="./assets/engineering-workflow.svg" width="100%" alt="MZ App Studio workflow: Discover, Design, Engineer, Integrate, Ship" />
-</div>
-
 ---
 
 <div align="center">
 
-<sub>01 &nbsp; / &nbsp; FLAGSHIP ECOSYSTEM</sub>
+<sub>`MODULE 01` // FLAGSHIP PRODUCTION ECOSYSTEM</sub>
 
 # SALONIFY
 
-**Multi-role salon discovery, real-time booking & partner operations platform.**
+**Multi-role salon discovery, real-time slot engine & partner operations platform.**
 
 </div>
 
-Salonify unifies customers, salon owners, and web administrators inside a single synchronized architecture — pairing high-speed mobile discovery with real-time slot availability and business analytics.
-
-<div align="center">
-<img src="./assets/salonify-ecosystem.svg" width="100%" alt="Salonify product ecosystem connecting customers, salon partners and administration" />
-</div>
+```text
+[ CLIENT APP (FLUTTER) ] <==== REAL-TIME SYNC ====> [ FIREBASE / SUPABASE CORE ] <==== LIVE TELEMETRY ====> [ SALON & WEB ADMIN ]
+```
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-**CUSTOMER EXPERIENCE**
+#### `NODE_01` // CLIENT LAYER
 
-- Location-aware salon discovery and service browsing
-- Real-time urgent appointment slot search
-- Saved salons, addresses, and booking history
-- Streamlined checkout and profile preferences
+- Geo-aware salon & service discovery
+- Live urgent appointment slot search
+- Saved venues, addresses & history
+- Frictionless booking & profile state
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-**PARTNER & ADMIN ENGINE**
+#### `NODE_02` // PARTNER ENGINE
 
-- Dedicated salon owner operations dashboard
-- Dynamic service, pricing, and staff scheduling
-- Automated booking state and customer workflows
-- Earnings telemetry and web-based admin controls
+- Salon owner command dashboard
+- Dynamic pricing, services & staff
+- Automated booking state machine
+- Real-time schedule synchronization
+
+</td>
+<td width="34%" valign="top">
+
+#### `NODE_03` // ADMIN CONTROL
+
+- Web-based multi-tenant oversight
+- Revenue & booking telemetry
+- Role-based access & verification
+- Scalable cloud data architecture
 
 </td>
 </tr>
@@ -119,64 +140,82 @@ Salonify unifies customers, salon owners, and web administrators inside a single
 
 <br /><br />
 
-<a href="https://github.com/Muzammil0369/saloon_app"><img src="https://img.shields.io/badge/EXPLORE_THE_FLAGSHIP-F47719?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white" alt="Explore Salonify repository" /></a>
+<a href="https://github.com/Muzammil0369/saloon_app"><img src="https://img.shields.io/badge/INSPECT_SALONIFY_SOURCE-F47719?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white" alt="Explore Salonify repository" /></a>
 
 </div>
 
 ---
 
 <div align="center">
-<sub>02 &nbsp; / &nbsp; SELECTED BUILDS & AI LAB</sub>
 
-# PRODUCTS & EXPERIMENTS
+<sub>`MODULE 02` // DEPLOYED SYSTEMS & AI R&D LAB</sub>
+
+# PRODUCT MATRIX
+
 </div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### CUREAI &nbsp; `AI HEALTH`
+### `01` // CUREAI &nbsp; ![AI](https://img.shields.io/badge/AI_ENGINE-F47719?style=flat-square&labelColor=17130E)
 
-An AI-powered wellness assistant leveraging the **Gemini API** to transform raw user health inputs into structured, actionable guidance and clean mobile workflows.
+Intelligent wellness copilot powered by the **Gemini API** — converting unstructured user health context into deterministic, structured mobile guidance.
 
-<code>FLUTTER</code> &nbsp; <code>DART</code> &nbsp; <code>GEMINI API</code> &nbsp; <code>STRUCTURED AI</code>
+```text
+INPUT: Raw Health Context -> GEMINI PIPELINE -> OUTPUT: Structured Care Plan
+```
 
-<sub>PRIVATE REPOSITORY · ACTIVE R&D</sub>
+`FLUTTER` &nbsp; `DART` &nbsp; `GEMINI API` &nbsp; `STRUCTURED AI`
+
+<sub>`ACCESS: PRIVATE REPOSITORY · ACTIVE R&D`</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### INFLUXBRIDGE &nbsp; `FINTECH × CREATOR`
+### `02` // INFLUXBRIDGE &nbsp; ![FINTECH](https://img.shields.io/badge/MARKETPLACE-F2C477?style=flat-square&labelColor=17130E)
 
-A multi-sided marketplace connecting brands, creators, and agency pipelines through role-specific dashboards and automated operational workflows.
+Multi-sided fintech and creator-commerce infrastructure connecting brands, creators, and agencies through role-isolated operational pipelines.
 
-<code>NEXT.JS</code> &nbsp; <code>TYPESCRIPT</code> &nbsp; <code>SUPABASE</code>
+```text
+ENTITIES: Brands × Creators × Agencies -> Automated Workflow Engine
+```
 
-<a href="https://github.com/Muzammil0369/influxbridge">VIEW REPOSITORY ↗</a>
+`NEXT.JS` &nbsp; `TYPESCRIPT` &nbsp; `SUPABASE`
+
+<a href="https://github.com/Muzammil0369/influxbridge">ACCESS REPOSITORY ↗</a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### MZ APP STUDIO &nbsp; `VENTURE LAB`
+### `03` // MZ APP STUDIO &nbsp; ![STUDIO](https://img.shields.io/badge/VENTURE_LAB-D9A04C?style=flat-square&labelColor=17130E)
 
-Independent product studio shipping mobile applications, web platforms, and AI-enabled tools from initial Figma system to production release.
+Independent product engineering studio shipping mobile apps, web systems, and AI-augmented products from Figma architecture to production release.
 
-<code>PRODUCT ARCHITECTURE</code> &nbsp; <code>FLUTTER</code> &nbsp; <code>WEB</code>
+```text
+DELIVERY: Concept -> Figma System -> Full-Stack Build -> Live Launch
+```
 
-<a href="https://muzammil0369.github.io/mzappstudio-site/">VISIT STUDIO SITE ↗</a>
+`PRODUCT ARCHITECTURE` &nbsp; `FLUTTER` &nbsp; `WEB`
+
+<a href="https://muzammil0369.github.io/mzappstudio-site/">LAUNCH STUDIO PORTAL ↗</a>
 
 </td>
 <td width="50%" valign="top">
 
-### AI-ACCELERATED DELIVERY &nbsp; `WORKFLOW`
+### `04` // FIGMA → FLUTTER PROTOCOL &nbsp; ![FAST](https://img.shields.io/badge/HIGH_VELOCITY-F47719?style=flat-square&labelColor=17130E)
 
-Combining deterministic engineering with LLM-assisted prototyping, automated QA, and clean modular architecture for fast turnaround launches.
+Rapid-turnaround engineering protocol translating complex design systems into clean, modular, state-managed Flutter & React applications.
 
-<code>FIGMA → FLUTTER</code> &nbsp; <code>API DESIGN</code> &nbsp; <code>CI/CD</code>
+```text
+SPEC: Design Tokens + Clean Navigation + Cloud APIs -> Production Build
+```
 
-<sub>OPEN FOR COLLABORATION</sub>
+`FIGMA SYSTEMS` &nbsp; `STATE MANAGEMENT` &nbsp; `CI/CD`
+
+<sub>`STATUS: AVAILABLE FOR SELECT BUILDS`</sub>
 
 </td>
 </tr>
@@ -185,39 +224,45 @@ Combining deterministic engineering with LLM-assisted prototyping, automated QA,
 ---
 
 <div align="center">
-<sub>03 &nbsp; / &nbsp; TECHNICAL ARCHITECTURE & STACK</sub>
 
-# ENGINEERING TOOLKIT
+<sub>`MODULE 03` // CORE ARCHITECTURE & TECH MATRIX</sub>
+
+# ENGINEERING STACK
+
+<br />
 
 <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,firebase,supabase,ts,nodejs,nextjs,js,git,github,figma&theme=dark&perline=6" alt="Flutter, Dart, Android Studio, Firebase, Supabase, TypeScript, Node.js, Next.js, JavaScript, Git, GitHub and Figma" />
 
 <br /><br />
 
-<img src="https://img.shields.io/badge/AI_&_LLMS-GEMINI%20API%20%2F%20PROMPT%20SYSTEMS-17130E?style=flat-square&labelColor=F47719" alt="AI and LLMs" />
-<img src="https://img.shields.io/badge/MOBILE-FLUTTER%20%2F%20DART-17130E?style=flat-square&labelColor=9A5A1C" alt="Mobile development" />
-<img src="https://img.shields.io/badge/BACKEND-FIREBASE%20%2F%20SUPABASE-17130E?style=flat-square&labelColor=9A5A1C" alt="Backend development" />
-<img src="https://img.shields.io/badge/WEB-NEXT.JS%20%2F%20TYPESCRIPT-17130E?style=flat-square&labelColor=9A5A1C" alt="Web development" />
-<img src="https://img.shields.io/badge/DESIGN-FIGMA%20SYSTEMS-17130E?style=flat-square&labelColor=9A5A1C" alt="Design" />
+| LAYER | TECHNOLOGIES & CAPABILITIES |
+| :--- | :--- |
+| **`AI & INTELLIGENCE`** | Gemini API · Structured JSON Outputs · Prompt Architecture · AI-Assisted Workflows |
+| **`MOBILE RUNTIME`** | Flutter · Dart · Custom Animations · Responsive Multi-Device Layouts · Clean State |
+| **`CLOUD & DATA`** | Firebase · Cloud Firestore · Supabase · Auth · Real-Time Listeners · Role Security |
+| **`WEB & FULL-STACK`** | Next.js · TypeScript · React · Node.js · REST / Realtime APIs · Vercel |
+| **`DESIGN & OPS`** | Figma Design-to-Code · Git / GitHub Workflows · Modular Architecture · APK / Web Releases |
 
 </div>
 
 ---
 
 <div align="center">
-<sub>04 &nbsp; / &nbsp; TELEMETRY & OPEN SOURCE</sub>
 
-# GITHUB ACTIVITY & REPOSITORIES
+<sub>`MODULE 04` // LIVE TELEMETRY & COMMIT STREAM</sub>
 
-**Live commit history, private/public contributions, and repository telemetry on GitHub.**
+# GITHUB ACTIVITY
+
+**Real-time commit graph, private/public contributions, and repository telemetry.**
 
 <br />
 
 <a href="https://github.com/Muzammil0369?tab=overview"><img src="https://img.shields.io/badge/OPEN_LIVE_CONTRIBUTION_GRAPH-F47719?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white" alt="Open real GitHub contribution graph" /></a>
-<a href="https://github.com/Muzammil0369?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-F2C477?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white" alt="Explore repositories" /></a>
+<a href="https://github.com/Muzammil0369?tab=repositories"><img src="https://img.shields.io/badge/BROWSE_ALL_REPOSITORIES-F2C477?style=for-the-badge&labelColor=17130E&logo=github&logoColor=white" alt="Explore repositories" /></a>
 
 <br /><br />
 
-<sub>Inspect full commit cadence, year-by-year activity timelines, and pinned source code directly on GitHub.</sub>
+<sub>Direct link to GitHub's native contribution calendar, year selector, and verified activity timeline.</sub>
 
 </div>
 
@@ -225,21 +270,23 @@ Combining deterministic engineering with LLM-assisted prototyping, automated QA,
 
 <div align="center">
 
-# LET'S BUILD SOMETHING INTELLIGENT.
+<sub>`MODULE 05` // INITIATE UPLINK</sub>
 
-**Have a product idea, Figma design, or AI workflow ready to ship?**
+# LET'S BUILD SOMETHING NEXT-GEN.
+
+**Have a product vision, Figma system, or AI workflow ready to engineer?**
 
 <br />
 
-<a href="https://muzammil0369.github.io/mzappstudio-site/"><img src="https://img.shields.io/badge/EXPLORE_MZ_APP_STUDIO-F47719?style=for-the-badge&labelColor=17130E&logo=googlechrome&logoColor=white" alt="Explore MZ App Studio" /></a>
-<a href="mailto:mzappstudio@outlook.com"><img src="https://img.shields.io/badge/START_A_CONVERSATION-F2C477?style=for-the-badge&labelColor=17130E&logo=microsoftoutlook&logoColor=white" alt="Start a conversation" /></a>
+<a href="https://muzammil0369.github.io/mzappstudio-site/"><img src="https://img.shields.io/badge/ENTER_MZ_APP_STUDIO-F47719?style=for-the-badge&labelColor=17130E&logo=googlechrome&logoColor=white" alt="Explore MZ App Studio" /></a>
+<a href="mailto:mzappstudio@outlook.com"><img src="https://img.shields.io/badge/OPEN_DIRECT_CHANNEL-F2C477?style=for-the-badge&labelColor=17130E&logo=microsoftoutlook&logoColor=white" alt="Start a conversation" /></a>
 
 <br /><br />
 
-<a href="mailto:mzappstudio@outlook.com">mzappstudio@outlook.com</a>
+`DIRECT_COMMS:` <a href="mailto:mzappstudio@outlook.com">mzappstudio@outlook.com</a>
 
-<br /><br />
+<br />
 
-<sub>© Muzammil Asif · MZ App Studio &nbsp; / &nbsp; BUILD · INNOVATE · SCALE</sub>
+<sub>`© MUZAMMIL ASIF // MZ APP STUDIO — BUILD · INNOVATE · SCALE`</sub>
 
 </div>
